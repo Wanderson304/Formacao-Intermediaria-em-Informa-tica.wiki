@@ -1,1 +1,0 @@
-**Formação Intermediara em Informática - Analista  de Redes**
