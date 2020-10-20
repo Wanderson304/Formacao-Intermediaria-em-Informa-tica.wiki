@@ -1,1 +1,0 @@
-**Formação Intermediara em Informática - Administrador de Sistemas Linux**
